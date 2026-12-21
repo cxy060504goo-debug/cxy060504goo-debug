@@ -1,4 +1,12 @@
-## Hi there 👋
+# 曹潇颖
+
+华东师范大学 历史学系 本科生。
+
+**个人主页**：[https://cxy060504goo-debug.github.io/cxy060504goo-debug/](https://cxy060504goo-debug.github.io/cxy060504goo-debug/)
+
+**GitHub**：[cxy060504goo-debug](https://github.com/cxy060504goo-debug)
+
+主页里有我的项目经历、个人经历与动态。
 
 <!--
 **cxy060504goo-debug/cxy060504goo-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
